@@ -1,0 +1,73 @@
+<div class="energy-frame">
+
+    <div class="battery">
+        <div class="battery-level"></div>
+    </div>
+
+    <div class="energy-text">
+        طاقة النظام: <span id="percent">100%</span>
+    </div>
+
+</div>
+
+<style>
+
+.energy-frame{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    width:320px;
+    padding:15px;
+
+    border:2px solid #00d9ff;
+    border-radius:15px;
+
+    box-shadow:
+    0 0 8px #00d9ff,
+    inset 0 0 8px #00d9ff55;
+
+    background:rgba(0,0,0,.15);
+
+    font-family:Arial;
+}
+
+.battery{
+    width:65px;
+    height:30px;
+    border:2px solid white;
+    border-radius:5px;
+    position:relative;
+    overflow:hidden;
+}
+
+.battery::after{
+    content:"";
+    position:absolute;
+    right:-8px;
+    top:8px;
+    width:5px;
+    height:10px;
+    background:white;
+    border-radius:2px;
+}
+
+/* 👇 هنا التغيير */
+.battery-level{
+    width:100%;   /* بدل 15% */
+    height:100%;
+    background:#22c55e;
+    transition:1s;
+}
+
+.energy-text{
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.energy-text span{
+    color:#22c55e;
+}
+
+</style>
